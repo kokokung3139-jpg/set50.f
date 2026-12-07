@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-07T19:15:17.151036+07:00",
-  "updated_display": "07/12/2026 19:15:17",
+  "updated_at": "2026-12-08T06:55:55.737122+07:00",
+  "updated_display": "08/12/2026 06:55:55",
   "set50_index": {
     "sym": "SET50",
     "sector": "INDEX",
     "source": "synthetic",
-    "price": 991.5,
+    "price": 991.02,
     "prev": 994.79,
-    "pct": -0.33,
-    "rsi": 49.4,
+    "pct": -0.38,
+    "rsi": 49.1,
     "macd": null,
     "macd_sig": null,
-    "macd_hist": 0.152,
+    "macd_hist": 0.155,
     "ma50": null,
     "ma200": null,
     "bb_upper": null,
@@ -43,15 +43,15 @@
       "target": 994.79,
       "support": 985.88,
       "stop_loss": 973.18,
-      "risk": 18.32,
-      "reward": 3.29,
-      "rr_ratio": 0.18,
+      "risk": 17.84,
+      "reward": 3.77,
+      "rr_ratio": 0.21,
       "dw_type": "WAIT",
       "dw_emoji": "⏸️",
       "dw_grade": "-",
       "factors": [
         {
-          "name": "RSI 49.4 Neutral",
+          "name": "RSI 49.1 Neutral",
           "score": 0,
           "weight": 15
         },
@@ -66,7 +66,7 @@
           "weight": 15
         },
         {
-          "name": "-0.33% Flat",
+          "name": "-0.38% Flat",
           "score": 0,
           "weight": 10
         }
@@ -75,9 +75,9 @@
         {
           "level_name": "Fib 50.0%",
           "level": 994.79,
-          "distance": 3.29,
-          "distance_pct": 0.33,
-          "probability": 54,
+          "distance": 3.77,
+          "distance_pct": 0.38,
+          "probability": 53,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 50.0%",
           "side": "CALL",
@@ -86,9 +86,9 @@
         {
           "level_name": "Fib 38.2%",
           "level": 1003.71,
-          "distance": 12.21,
-          "distance_pct": 1.23,
-          "probability": 51,
+          "distance": 12.69,
+          "distance_pct": 1.28,
+          "probability": 50,
           "type": "rejection",
           "label": "🚫 ชน Fib 38.2% เด้งลง",
           "side": "PUT",
@@ -97,8 +97,8 @@
         {
           "level_name": "Fib 50.0%",
           "level": 994.79,
-          "distance": 3.29,
-          "distance_pct": 0.33,
+          "distance": 3.77,
+          "distance_pct": 0.38,
           "probability": 47,
           "type": "rejection",
           "label": "🚫 ชน Fib 50.0% เด้งลง",
@@ -108,8 +108,8 @@
         {
           "level_name": "Fib 61.8%",
           "level": 985.88,
-          "distance": 5.62,
-          "distance_pct": 0.57,
+          "distance": 5.14,
+          "distance_pct": 0.52,
           "probability": 43,
           "type": "breakdown",
           "label": "⬇️ หลุด Fib 61.8%",
@@ -119,8 +119,8 @@
         {
           "level_name": "Fib 38.2%",
           "level": 1003.71,
-          "distance": 12.21,
-          "distance_pct": 1.23,
+          "distance": 12.69,
+          "distance_pct": 1.28,
           "probability": 42,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 38.2%",
@@ -130,8 +130,8 @@
         {
           "level_name": "Fib 78.6%",
           "level": 973.18,
-          "distance": 18.32,
-          "distance_pct": 1.85,
+          "distance": 17.84,
+          "distance_pct": 1.8,
           "probability": 33,
           "type": "breakdown",
           "label": "⬇️ หลุด Fib 78.6%",
@@ -141,9 +141,9 @@
         {
           "level_name": "Fib 23.6%",
           "level": 1014.75,
-          "distance": 23.25,
-          "distance_pct": 2.34,
-          "probability": 30,
+          "distance": 23.73,
+          "distance_pct": 2.39,
+          "probability": 29,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 23.6%",
           "side": "CALL",
@@ -152,8 +152,8 @@
         {
           "level_name": "Fib 100% (Low)",
           "level": 957.0,
-          "distance": 34.5,
-          "distance_pct": 3.48,
+          "distance": 34.02,
+          "distance_pct": 3.43,
           "probability": 13,
           "type": "breakdown",
           "label": "⬇️ หลุด Fib 100% (Low)",
@@ -163,8 +163,8 @@
         {
           "level_name": "Fib 0% (High)",
           "level": 1032.59,
-          "distance": 41.09,
-          "distance_pct": 4.14,
+          "distance": 41.57,
+          "distance_pct": 4.19,
           "probability": 9,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 0% (High)",
@@ -178,13 +178,13 @@
     "sym": "S50_FUTURES",
     "sector": "FUTURES",
     "source": "synthetic_from_spot",
-    "price": 990.6,
+    "price": 990.12,
     "prev": 994.79,
-    "pct": -0.33,
-    "rsi": 49.4,
+    "pct": -0.38,
+    "rsi": 49.1,
     "macd": null,
     "macd_sig": null,
-    "macd_hist": 0.152,
+    "macd_hist": 0.155,
     "ma50": null,
     "ma200": null,
     "bb_upper": null,
@@ -216,15 +216,15 @@
       "target": 994.79,
       "support": 985.88,
       "stop_loss": 973.18,
-      "risk": 17.42,
-      "reward": 4.19,
-      "rr_ratio": 0.24,
+      "risk": 16.94,
+      "reward": 4.67,
+      "rr_ratio": 0.28,
       "dw_type": "WAIT",
       "dw_emoji": "⏸️",
       "dw_grade": "-",
       "factors": [
         {
-          "name": "RSI 49.4 Neutral",
+          "name": "RSI 49.1 Neutral",
           "score": 0,
           "weight": 15
         },
@@ -239,7 +239,7 @@
           "weight": 15
         },
         {
-          "name": "-0.33% Flat",
+          "name": "-0.38% Flat",
           "score": 0,
           "weight": 10
         }
@@ -248,8 +248,8 @@
         {
           "level_name": "Fib 50.0%",
           "level": 994.79,
-          "distance": 4.19,
-          "distance_pct": 0.42,
+          "distance": 4.67,
+          "distance_pct": 0.47,
           "probability": 53,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 50.0%",
@@ -259,8 +259,8 @@
         {
           "level_name": "Fib 38.2%",
           "level": 1003.71,
-          "distance": 13.11,
-          "distance_pct": 1.32,
+          "distance": 13.59,
+          "distance_pct": 1.37,
           "probability": 50,
           "type": "rejection",
           "label": "🚫 ชน Fib 38.2% เด้งลง",
@@ -270,8 +270,8 @@
         {
           "level_name": "Fib 50.0%",
           "level": 994.79,
-          "distance": 4.19,
-          "distance_pct": 0.42,
+          "distance": 4.67,
+          "distance_pct": 0.47,
           "probability": 47,
           "type": "rejection",
           "label": "🚫 ชน Fib 50.0% เด้งลง",
@@ -281,8 +281,8 @@
         {
           "level_name": "Fib 61.8%",
           "level": 985.88,
-          "distance": 4.72,
-          "distance_pct": 0.48,
+          "distance": 4.24,
+          "distance_pct": 0.43,
           "probability": 43,
           "type": "breakdown",
           "label": "⬇️ หลุด Fib 61.8%",
@@ -292,8 +292,8 @@
         {
           "level_name": "Fib 38.2%",
           "level": 1003.71,
-          "distance": 13.11,
-          "distance_pct": 1.32,
+          "distance": 13.59,
+          "distance_pct": 1.37,
           "probability": 42,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 38.2%",
@@ -303,8 +303,8 @@
         {
           "level_name": "Fib 78.6%",
           "level": 973.18,
-          "distance": 17.42,
-          "distance_pct": 1.76,
+          "distance": 16.94,
+          "distance_pct": 1.71,
           "probability": 33,
           "type": "breakdown",
           "label": "⬇️ หลุด Fib 78.6%",
@@ -314,8 +314,8 @@
         {
           "level_name": "Fib 23.6%",
           "level": 1014.75,
-          "distance": 24.15,
-          "distance_pct": 2.44,
+          "distance": 24.63,
+          "distance_pct": 2.49,
           "probability": 29,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 23.6%",
@@ -325,9 +325,9 @@
         {
           "level_name": "Fib 100% (Low)",
           "level": 957.0,
-          "distance": 33.6,
-          "distance_pct": 3.39,
-          "probability": 13,
+          "distance": 33.12,
+          "distance_pct": 3.35,
+          "probability": 14,
           "type": "breakdown",
           "label": "⬇️ หลุด Fib 100% (Low)",
           "side": "PUT",
@@ -336,8 +336,8 @@
         {
           "level_name": "Fib 0% (High)",
           "level": 1032.59,
-          "distance": 41.99,
-          "distance_pct": 4.24,
+          "distance": 42.47,
+          "distance_pct": 4.29,
           "probability": 9,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 0% (High)",
@@ -346,12 +346,12 @@
         }
       ]
     },
-    "spot_price": 991.5,
+    "spot_price": 991.02,
     "basis": -0.9,
     "basis_pct": -0.09,
     "structure": "BACKWARDATION",
     "days_to_exp": 22,
-    "fair_value": 990.6,
+    "fair_value": 990.12,
     "fv_deviation": 0
   },
   "stocks": [
@@ -548,46 +548,46 @@
     {
       "sym": "AOT",
       "sector": "Transport",
-      "price": 55.5,
-      "prev": 55.75,
-      "pct": -0.45,
+      "price": 54.69,
+      "prev": 54.94,
+      "pct": -0.46,
       "rsi": 34.2,
-      "macd": -1.305,
-      "macd_sig": -0.907,
-      "macd_hist": -0.398,
-      "ma50": 59.42,
+      "macd": -1.286,
+      "macd_sig": -0.894,
+      "macd_hist": -0.392,
+      "ma50": 58.55,
       "ma200": null,
-      "bb_upper": 64.35,
-      "bb_middle": 58.85,
-      "bb_lower": 53.35,
+      "bb_upper": 63.41,
+      "bb_middle": 57.99,
+      "bb_lower": 52.57,
       "vol_trend": 0.52,
-      "atr": 1.42,
+      "atr": 1.4,
       "hist_vol": 25.1,
       "vol_class": "LOW",
       "fibs": {
-        "0%": 62.25,
-        "23.6%": 60.24,
-        "38.2%": 59.0,
-        "50.0%": 58.0,
-        "61.8%": 57.0,
-        "78.6%": 55.57,
-        "100%": 53.75,
-        "EXT_1236": 64.26,
-        "EXT_1618": 67.5
+        "0%": 61.34,
+        "23.6%": 59.36,
+        "38.2%": 58.14,
+        "50.0%": 57.15,
+        "61.8%": 56.17,
+        "78.6%": 54.76,
+        "100%": 52.97,
+        "EXT_1236": 63.32,
+        "EXT_1618": 66.52
       },
       "fib_pos": "BELOW_786",
-      "high_30d": 62.25,
-      "low_30d": 53.75,
+      "high_30d": 61.34,
+      "low_30d": 52.97,
       "prediction": {
         "direction": "STRONG_SELL",
         "confidence": 1,
         "score": -49,
-        "target": 53.75,
-        "support": 55.57,
-        "stop_loss": 57.0,
-        "risk": 1.5,
-        "reward": 1.75,
-        "rr_ratio": 1.17,
+        "target": 52.97,
+        "support": 54.76,
+        "stop_loss": 56.17,
+        "risk": 1.48,
+        "reward": 1.72,
+        "rr_ratio": 1.16,
         "dw_type": "PUT",
         "dw_emoji": "🔴",
         "dw_grade": "C",
@@ -623,7 +623,7 @@
             "weight": 10
           },
           {
-            "name": "-0.45% Flat",
+            "name": "-0.46% Flat",
             "score": 0,
             "weight": 10
           },
@@ -636,7 +636,7 @@
         "breakouts": [
           {
             "level_name": "Fib 78.6%",
-            "level": 55.57,
+            "level": 54.76,
             "distance": 0.07,
             "distance_pct": 0.13,
             "probability": 90,
@@ -647,9 +647,9 @@
           },
           {
             "level_name": "Fib 61.8%",
-            "level": 57.0,
-            "distance": 1.5,
-            "distance_pct": 2.7,
+            "level": 56.17,
+            "distance": 1.48,
+            "distance_pct": 2.71,
             "probability": 90,
             "type": "rejection",
             "label": "🚫 ชน Fib 61.8% เด้งลง",
@@ -658,9 +658,9 @@
           },
           {
             "level_name": "Fib 100% (Low)",
-            "level": 53.75,
-            "distance": 1.75,
-            "distance_pct": 3.15,
+            "level": 52.97,
+            "distance": 1.72,
+            "distance_pct": 3.14,
             "probability": 89,
             "type": "breakdown",
             "label": "⬇️ หลุด Fib 100% (Low)",
@@ -669,7 +669,7 @@
           },
           {
             "level_name": "Fib 78.6%",
-            "level": 55.57,
+            "level": 54.76,
             "distance": 0.07,
             "distance_pct": 0.13,
             "probability": 33,
@@ -680,9 +680,9 @@
           },
           {
             "level_name": "Fib 61.8%",
-            "level": 57.0,
-            "distance": 1.5,
-            "distance_pct": 2.7,
+            "level": 56.17,
+            "distance": 1.48,
+            "distance_pct": 2.71,
             "probability": 15,
             "type": "breakout_up",
             "label": "⬆️ ทะลุ Fib 61.8%",
@@ -691,8 +691,8 @@
           },
           {
             "level_name": "Fib 50.0%",
-            "level": 58.0,
-            "distance": 2.5,
+            "level": 57.15,
+            "distance": 2.46,
             "distance_pct": 4.5,
             "probability": 5,
             "type": "breakout_up",
@@ -702,8 +702,8 @@
           },
           {
             "level_name": "Fib 38.2%",
-            "level": 59.0,
-            "distance": 3.5,
+            "level": 58.14,
+            "distance": 3.45,
             "distance_pct": 6.31,
             "probability": 5,
             "type": "breakout_up",
@@ -4010,158 +4010,6 @@
         "direction": "DOWN"
       },
       "success_prob": 43
-    },
-    {
-      "sym": "MINT",
-      "sector": "Food",
-      "price": 22.6,
-      "prev": 22.15,
-      "pct": 2.03,
-      "rsi": 62.6,
-      "macd": 0.266,
-      "macd_sig": 0.231,
-      "macd_hist": 0.035,
-      "ma50": 21.3,
-      "ma200": null,
-      "bb_upper": 22.75,
-      "bb_middle": 22.0,
-      "bb_lower": 21.25,
-      "vol_trend": 1.28,
-      "atr": 0.47,
-      "hist_vol": 23.4,
-      "vol_class": "LOW",
-      "fibs": {
-        "0%": 22.6,
-        "23.6%": 22.06,
-        "38.2%": 21.72,
-        "50.0%": 21.45,
-        "61.8%": 21.18,
-        "78.6%": 20.79,
-        "100%": 20.3,
-        "EXT_1236": 23.14,
-        "EXT_1618": 24.02
-      },
-      "fib_pos": "ABOVE_236",
-      "high_30d": 22.6,
-      "low_30d": 20.3,
-      "prediction": {
-        "direction": "STRONG_BUY",
-        "confidence": 97,
-        "score": 47,
-        "target": 23.14,
-        "support": 22.06,
-        "stop_loss": 21.72,
-        "risk": 0.88,
-        "reward": 0.54,
-        "rr_ratio": 0.61,
-        "dw_type": "CALL",
-        "dw_emoji": "🟢",
-        "dw_grade": "A",
-        "factors": [
-          {
-            "name": "RSI 62.6 Bullish",
-            "score": 10,
-            "weight": 15
-          },
-          {
-            "name": "MACD ▲ Weak Bull",
-            "score": 4,
-            "weight": 15
-          },
-          {
-            "name": "MACD เหนือ Signal Line ✓",
-            "score": 5,
-            "weight": 5
-          },
-          {
-            "name": "เหนือ Fib 23.6% (Strong Bull zone)",
-            "score": 12,
-            "weight": 15
-          },
-          {
-            "name": "Volume 1.28x + ขึ้น",
-            "score": 4,
-            "weight": 10
-          },
-          {
-            "name": "BB Upper half (Bull momentum)",
-            "score": 5,
-            "weight": 10
-          },
-          {
-            "name": "+2.03% Good gain",
-            "score": 7,
-            "weight": 10
-          }
-        ],
-        "breakouts": [
-          {
-            "level_name": "Fib EXT 123.6%",
-            "level": 23.14,
-            "distance": 0.54,
-            "distance_pct": 2.39,
-            "probability": 95,
-            "type": "breakout_up",
-            "label": "⬆️ ทะลุ Fib EXT 123.6%",
-            "side": "CALL",
-            "is_primary": true
-          },
-          {
-            "level_name": "Fib EXT 161.8%",
-            "level": 24.02,
-            "distance": 1.42,
-            "distance_pct": 6.28,
-            "probability": 76,
-            "type": "breakout_up",
-            "label": "⬆️ ทะลุ Fib EXT 161.8%",
-            "side": "CALL",
-            "is_primary": true
-          },
-          {
-            "level_name": "Fib 23.6%",
-            "level": 22.06,
-            "distance": 0.54,
-            "distance_pct": 2.39,
-            "probability": 22,
-            "type": "breakdown",
-            "label": "⬇️ หลุด Fib 23.6%",
-            "side": "PUT",
-            "is_primary": false
-          },
-          {
-            "level_name": "Fib 38.2%",
-            "level": 21.72,
-            "distance": 0.88,
-            "distance_pct": 3.89,
-            "probability": 8,
-            "type": "breakdown",
-            "label": "⬇️ หลุด Fib 38.2%",
-            "side": "PUT",
-            "is_primary": false
-          },
-          {
-            "level_name": "Fib 50.0%",
-            "level": 21.45,
-            "distance": 1.15,
-            "distance_pct": 5.09,
-            "probability": 5,
-            "type": "breakdown",
-            "label": "⬇️ หลุด Fib 50.0%",
-            "side": "PUT",
-            "is_primary": false
-          }
-        ]
-      },
-      "radar": {
-        "momentum": 70,
-        "volume": 70,
-        "trend": 50,
-        "setup": 58,
-        "sync": 30,
-        "total": 60,
-        "direction": "UP"
-      },
-      "success_prob": 75
     },
     {
       "sym": "MTC",
@@ -8998,10 +8846,10 @@
   "sectors": [
     {
       "sector": "Food",
-      "count": 5,
-      "avg_rsi": 66.8,
-      "avg_pct": 1.66,
-      "buy": 4,
+      "count": 4,
+      "avg_rsi": 67.8,
+      "avg_pct": 1.56,
+      "buy": 3,
       "sell": 0,
       "hold": 1
     },
@@ -9126,7 +8974,7 @@
       "sector": "Transport",
       "count": 2,
       "avg_rsi": 36.4,
-      "avg_pct": -0.51,
+      "avg_pct": -0.52,
       "buy": 0,
       "sell": 2,
       "hold": 0
@@ -9156,29 +9004,6 @@
         },
         "success_prob": 77,
         "upside_pct": 1.06
-      },
-      {
-        "sym": "MINT",
-        "price": 22.6,
-        "pct": 2.03,
-        "rsi": 62.6,
-        "sector": "Food",
-        "target": 23.14,
-        "support": 22.06,
-        "stop_loss": 21.72,
-        "direction_label": "STRONG_BUY",
-        "confidence": 97,
-        "radar": {
-          "momentum": 70,
-          "volume": 70,
-          "trend": 50,
-          "setup": 58,
-          "sync": 30,
-          "total": 60,
-          "direction": "UP"
-        },
-        "success_prob": 75,
-        "upside_pct": 2.39
       },
       {
         "sym": "TU",
@@ -9274,15 +9099,15 @@
       }
     ],
     "down": [],
-    "total_up": 6,
+    "total_up": 5,
     "total_down": 0
   },
   "summary": {
-    "total": 50,
-    "buy": 23,
+    "total": 49,
+    "buy": 22,
     "sell": 20,
     "hold": 7,
-    "avg_confidence": 47.4,
-    "avg_rsi": 49.4
+    "avg_confidence": 46.4,
+    "avg_rsi": 49.1
   }
 }
