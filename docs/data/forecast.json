@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T05:17:35.640741+07:00",
-  "updated_display": "16/12/2026 05:17:35",
+  "updated_at": "2026-12-16T11:48:35.640392+07:00",
+  "updated_display": "16/12/2026 11:48:35",
   "set50_index": {
     "sym": "SET50",
     "sector": "INDEX",
@@ -178,7 +178,7 @@
     "sym": "S50_FUTURES",
     "sector": "FUTURES",
     "source": "synthetic_from_spot",
-    "price": 988.92,
+    "price": 988.96,
     "prev": 994.79,
     "pct": -0.53,
     "rsi": 47.8,
@@ -216,8 +216,8 @@
       "target": 994.79,
       "support": 985.88,
       "stop_loss": 973.18,
-      "risk": 15.74,
-      "reward": 5.87,
+      "risk": 15.78,
+      "reward": 5.83,
       "rr_ratio": 0.37,
       "dw_type": "WAIT",
       "dw_emoji": "⏸️",
@@ -248,7 +248,7 @@
         {
           "level_name": "Fib 50.0%",
           "level": 994.79,
-          "distance": 5.87,
+          "distance": 5.83,
           "distance_pct": 0.59,
           "probability": 50,
           "type": "breakout_up",
@@ -259,8 +259,8 @@
         {
           "level_name": "Fib 38.2%",
           "level": 1003.71,
-          "distance": 14.79,
-          "distance_pct": 1.5,
+          "distance": 14.75,
+          "distance_pct": 1.49,
           "probability": 50,
           "type": "rejection",
           "label": "🚫 ชน Fib 38.2% เด้งลง",
@@ -270,7 +270,7 @@
         {
           "level_name": "Fib 50.0%",
           "level": 994.79,
-          "distance": 5.87,
+          "distance": 5.83,
           "distance_pct": 0.59,
           "probability": 47,
           "type": "rejection",
@@ -281,7 +281,7 @@
         {
           "level_name": "Fib 61.8%",
           "level": 985.88,
-          "distance": 3.04,
+          "distance": 3.08,
           "distance_pct": 0.31,
           "probability": 44,
           "type": "breakdown",
@@ -292,8 +292,8 @@
         {
           "level_name": "Fib 38.2%",
           "level": 1003.71,
-          "distance": 14.79,
-          "distance_pct": 1.5,
+          "distance": 14.75,
+          "distance_pct": 1.49,
           "probability": 38,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 38.2%",
@@ -303,8 +303,8 @@
         {
           "level_name": "Fib 78.6%",
           "level": 973.18,
-          "distance": 15.74,
-          "distance_pct": 1.59,
+          "distance": 15.78,
+          "distance_pct": 1.6,
           "probability": 34,
           "type": "breakdown",
           "label": "⬇️ หลุด Fib 78.6%",
@@ -314,7 +314,7 @@
         {
           "level_name": "Fib 23.6%",
           "level": 1014.75,
-          "distance": 25.83,
+          "distance": 25.79,
           "distance_pct": 2.61,
           "probability": 26,
           "type": "breakout_up",
@@ -325,7 +325,7 @@
         {
           "level_name": "Fib 100% (Low)",
           "level": 957.0,
-          "distance": 31.92,
+          "distance": 31.96,
           "distance_pct": 3.23,
           "probability": 14,
           "type": "breakdown",
@@ -336,8 +336,8 @@
         {
           "level_name": "Fib 0% (High)",
           "level": 1032.59,
-          "distance": 43.67,
-          "distance_pct": 4.42,
+          "distance": 43.63,
+          "distance_pct": 4.41,
           "probability": 5,
           "type": "breakout_up",
           "label": "⬆️ ทะลุ Fib 0% (High)",
@@ -347,11 +347,11 @@
       ]
     },
     "spot_price": 989.49,
-    "basis": -0.57,
-    "basis_pct": -0.06,
+    "basis": -0.53,
+    "basis_pct": -0.05,
     "structure": "BACKWARDATION",
-    "days_to_exp": 14,
-    "fair_value": 988.92,
+    "days_to_exp": 13,
+    "fair_value": 988.96,
     "fv_deviation": 0
   },
   "stocks": [
@@ -363,7 +363,7 @@
       "pct": 0.0,
       "rsi": 50.4,
       "macd": -1.603,
-      "macd_sig": -1.914,
+      "macd_sig": -1.913,
       "macd_hist": 0.311,
       "ma50": 336.46,
       "ma200": null,
@@ -734,7 +734,7 @@
       "bb_upper": 15.29,
       "bb_middle": 12.71,
       "bb_lower": 10.12,
-      "vol_trend": 0.87,
+      "vol_trend": 2.41,
       "atr": 0.42,
       "hist_vol": 82.5,
       "vol_class": "HIGH",
@@ -754,8 +754,8 @@
       "low_30d": 10.9,
       "prediction": {
         "direction": "BUY",
-        "confidence": 73,
-        "score": 23,
+        "confidence": 65,
+        "score": 15,
         "target": 15.3,
         "support": 14.26,
         "stop_loss": 13.62,
@@ -787,8 +787,8 @@
             "weight": 15
           },
           {
-            "name": "Volume 0.87x (weak conviction)",
-            "score": 0,
+            "name": "Volume 2.41x + ลง (Selling pressure)",
+            "score": -8,
             "weight": 10
           },
           {
@@ -813,7 +813,7 @@
             "level": 15.3,
             "distance": 0.7,
             "distance_pct": 4.79,
-            "probability": 46,
+            "probability": 38,
             "type": "breakout_up",
             "label": "⬆️ ทะลุ Fib 0% (High)",
             "side": "CALL",
@@ -824,7 +824,7 @@
             "level": 14.26,
             "distance": 0.34,
             "distance_pct": 2.33,
-            "probability": 22,
+            "probability": 26,
             "type": "breakdown",
             "label": "⬇️ หลุด Fib 23.6%",
             "side": "PUT",
@@ -835,7 +835,7 @@
             "level": 16.34,
             "distance": 1.74,
             "distance_pct": 11.92,
-            "probability": 9,
+            "probability": 5,
             "type": "breakout_up",
             "label": "⬆️ ทะลุ Fib EXT 123.6%",
             "side": "CALL",
@@ -867,14 +867,14 @@
       },
       "radar": {
         "momentum": 81,
-        "volume": 40,
+        "volume": 95,
         "trend": 50,
         "setup": 80,
         "sync": 30,
-        "total": 61,
+        "total": 72,
         "direction": "UP"
       },
-      "success_prob": 66
+      "success_prob": 69
     },
     {
       "sym": "BBL",
@@ -884,8 +884,8 @@
       "pct": -1.11,
       "rsi": 42.7,
       "macd": -0.96,
-      "macd_sig": -0.945,
-      "macd_hist": -0.015,
+      "macd_sig": -0.946,
+      "macd_hist": -0.014,
       "ma50": 182.52,
       "ma200": null,
       "bb_upper": 184.65,
@@ -1607,7 +1607,7 @@
       "pct": -1.31,
       "rsi": 35.2,
       "macd": -0.464,
-      "macd_sig": -0.542,
+      "macd_sig": -0.541,
       "macd_hist": 0.077,
       "ma50": 7.8,
       "ma200": null,
@@ -2689,7 +2689,7 @@
       "pct": -2.03,
       "rsi": 38.0,
       "macd": -8.641,
-      "macd_sig": -9.938,
+      "macd_sig": -9.937,
       "macd_hist": 1.296,
       "ma50": 208.82,
       "ma200": null,
@@ -3369,7 +3369,7 @@
       "pct": -2.02,
       "rsi": 42.2,
       "macd": 0.614,
-      "macd_sig": 1.506,
+      "macd_sig": 1.505,
       "macd_hist": -0.892,
       "ma50": 243.98,
       "ma200": null,
@@ -3547,7 +3547,7 @@
       "prev": 106.0,
       "pct": -1.89,
       "rsi": 36.9,
-      "macd": -2.377,
+      "macd": -2.378,
       "macd_sig": -2.013,
       "macd_hist": -0.365,
       "ma50": 112.41,
@@ -4959,10 +4959,10 @@
       "price": 151.0,
       "prev": 153.5,
       "pct": -1.63,
-      "rsi": 42.0,
+      "rsi": 41.9,
       "macd": 0.38,
       "macd_sig": 0.736,
-      "macd_hist": -0.357,
+      "macd_hist": -0.356,
       "ma50": 151.32,
       "ma200": null,
       "bb_upper": 156.59,
@@ -5001,7 +5001,7 @@
         "dw_grade": "C",
         "factors": [
           {
-            "name": "RSI 42.0 Mild Bearish",
+            "name": "RSI 41.9 Mild Bearish",
             "score": -7,
             "weight": 15
           },
@@ -5138,7 +5138,7 @@
         "trend": 50,
         "setup": 52,
         "sync": 70,
-        "total": 63,
+        "total": 64,
         "direction": "DOWN"
       },
       "success_prob": 43
@@ -5706,7 +5706,7 @@
       "pct": -1.2,
       "rsi": 43.7,
       "macd": -0.035,
-      "macd_sig": 0.141,
+      "macd_sig": 0.14,
       "macd_hist": -0.176,
       "ma50": 125.28,
       "ma200": null,
@@ -9464,6 +9464,29 @@
         "upside_pct": 1.82
       },
       {
+        "sym": "BANPU",
+        "price": 14.6,
+        "pct": -0.68,
+        "rsi": 82.2,
+        "sector": "Energy",
+        "target": 15.3,
+        "support": 14.26,
+        "stop_loss": 13.62,
+        "direction_label": "BUY",
+        "confidence": 65,
+        "radar": {
+          "momentum": 81,
+          "volume": 95,
+          "trend": 50,
+          "setup": 80,
+          "sync": 30,
+          "total": 72,
+          "direction": "UP"
+        },
+        "success_prob": 69,
+        "upside_pct": 4.79
+      },
+      {
         "sym": "CBG",
         "price": 64.25,
         "pct": -0.39,
@@ -9485,29 +9508,6 @@
         },
         "success_prob": 68,
         "upside_pct": 2.33
-      },
-      {
-        "sym": "BANPU",
-        "price": 14.6,
-        "pct": -0.68,
-        "rsi": 82.2,
-        "sector": "Energy",
-        "target": 15.3,
-        "support": 14.26,
-        "stop_loss": 13.62,
-        "direction_label": "BUY",
-        "confidence": 73,
-        "radar": {
-          "momentum": 81,
-          "volume": 40,
-          "trend": 50,
-          "setup": 80,
-          "sync": 30,
-          "total": 61,
-          "direction": "UP"
-        },
-        "success_prob": 66,
-        "upside_pct": 4.79
       }
     ],
     "down": [],
@@ -9519,7 +9519,7 @@
     "buy": 15,
     "sell": 23,
     "hold": 12,
-    "avg_confidence": 43.3,
+    "avg_confidence": 43.2,
     "avg_rsi": 47.8
   }
 }
